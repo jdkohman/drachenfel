@@ -7,7 +7,7 @@ echo "<!DOCTYPE html>
 <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\" />
 <meta name=\"description\" content=\"\" />
 <link rel=\"stylesheet\" href=\"styles.css\">
-<link rel="icon" href="favicon.png">
+<link rel=\"icon\" href=\"favicon.png\">
 </head>
 <body>
 $(pandoc -f markdown index.md)
