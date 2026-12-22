@@ -12,4 +12,4 @@ echo "<!DOCTYPE html>
 <body>
 $(pandoc -f markdown index.md)
 </body>
-</html>" > static/index.html
+</html>" > docs/index.html
