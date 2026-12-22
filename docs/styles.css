@@ -20,7 +20,6 @@ time, mark, audio, video, hr {
   margin: 0;
   padding: 0;
   border: 0;
-  font: inherit;
   font-size: 100%;
   vertical-align: baseline;
   margin-inline: auto;
@@ -38,8 +37,9 @@ body {
   line-height: 1;
 }
 
-ol, ul {
+ul {
   list-style: none;
+  padding: 0 0 0.5rem 0;
 }
 
 blockquote, q {
@@ -83,11 +83,12 @@ h1 {
 h2 {
   font-size: 1.75rem;
   font-weight: bold;
-  padding: 1.5rem 0 0 0;
+  padding: 1rem 0 0 0;
 }
 
 p {
   letter-spacing: .03rem;
+  padding: 0 0 0.5rem 0;
 }
 
 a:not([class]) {
@@ -112,3 +113,7 @@ a:not([class]):focus {
   }
 }
 
+.eqn {
+  text-align: center;
+  font-family: monospace;
+}

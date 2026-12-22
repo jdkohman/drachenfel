@@ -10,6 +10,6 @@ echo "<!DOCTYPE html>
 <link rel=\"icon\" href=\"favicon.png\">
 </head>
 <body>
-$(pandoc -f markdown index.md)
+$(pandoc -f markdown index.md --toc)
 </body>
 </html>" > docs/index.html
