@@ -1,19 +1,3 @@
-# Drachenfel SRD
-Drachenfel, inspired by black metal and dark fantasy, is a pencil-and-paper role-playing game about (un)life as an accursed undead. This System Reference Document (SRD) contains the core rules and terms.
-
-## Author
-J.D. Kohman ([jdkohman@proton.me](mailto:jdkohman@proton.me)).
-
-## License
-Drachenfel's text is licensed under [Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/). You can share or adapt this text as long as you credit the [author](#author) and share your version under the same license.
-
-## Credit
-This text borrows from the Into the Odd SRD created by Chris McDowall. See more at [www.bastionland.com](https://www.bastionland.com/).
-
-## Table of Contents
-- [Ability Score](#ability-score)
-- [Character Creation](#character-creation)
-
 ## Ability Score
 Each attribute has a score in the range from 0 to 20.
 
