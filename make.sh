@@ -1,2 +1,2 @@
 #!/bin/bash
-pandoc -f markdown index.md --template=template.html --toc -o docs/index.html
+pandoc -f markdown index.md --template=template.html --toc --toc-depth=2 -o docs/index.html
