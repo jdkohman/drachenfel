@@ -41,11 +41,31 @@ Notation: + DEX means to add the [score's modifier](#modifier).
 
 ### Items
 - **Flash Powder**: Blinds anyone that fails a DEX Save for 1 round. 
-- **Fire Oil**: Sets an area alight. Deals d6 Damage each round. 
+- **Fire Pot**: Sets an area alight. Deals d6 Fire Damage.
 - **Bomb**: d10 Damage to all in Blast area. 
 - **Rocket**: d10 Damage and a colourful explosion. 
 - **Smoke-bomb**: Fills a room with smoke. Attacks are Impaired. 
 - **Poison**: Lose d20 to an attribute depending on the type (Deadly, Paralytic, Crippling, Mind-numbing, Intoxicating). 
 - **Ether**: Inhaled, VIT Save or pass out for an hour.
 - **Acid**: d6 Damage, burns through most materials.
-- **Antitoxin**: Neutralises most toxins. Distilled from Grave Moss. 
+- **Antitoxin**: Neutralises most toxins.
+
+### Grave Goods
+Match your highest [Ability Score](#ability-score) against your [Hit Protection](#character-creation) to find your starting equipment from the grave.
+
+**Starting Equipment Table**
+
+| AS   | 1 HP             | 2 HP       | 3 HP       | 4 HP      | 5 HP       | 6 HP          |
+|------|------------------|------------|------------|-----------|------------|---------------|
+| 2--8 | [Servant of Chaos](#servant-of-chaos) | Pyromancer | Tinkerer   | Cannoneer | Duelist    | Ardent Knight |
+| 9    | Witch            | Alchemist  | Surgeon    | Musketeer | Aristocrat | Mercenary     |
+| 10   | Heretic          | Astronomer | Blacksmith | Archer    | Acrobat    | Foot Soldier  |
+| 11   | Fanatic          | Magician   | Librarian  | Trapper   | Robber     | Town Guard    |
+| 12   | Ascetic Monk     | Wanderer   | Peasant    | Hermit    | Thief      | Deprived      |
+
+#### Servant of Chaos
+*A forgotten servant of a nameless god.*
+
+Grimoire of Chaos, Ritual Dagger of Lifesteal
+
+#### Pyromancer
