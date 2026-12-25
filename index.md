@@ -17,7 +17,7 @@ The modifier (mod) is the amount a score differs from 10.
 1. Roll 3d6 drop lowest (3kh2d6) for each [Ability Score](#ability-score).
 2. Swap your highest Ability Score with another.
 3. Start with d6 maximum Hit Protection (HP), a measure of ability to avoid vital damage.
-4. Consult the [Mementos Table]() for starting equipment.
+4. Consult the [Mementos Table](#grave-goods) for starting equipment.
 5. Describe or draw your appearance.
 6. Write your epitaph (name and grave inscription).
 
@@ -50,22 +50,36 @@ Notation: + DEX means to add the [score's modifier](#modifier).
 - **Acid**: d6 Damage, burns through most materials.
 - **Antitoxin**: Neutralises most toxins.
 
+### Grimoires
+- **Chaos:** *The book is bound in patchwork flesh. An eye peers out from the cover, blinking and watching--its color always changing.* Reading from this book causes an unpredictable effect. Roll two six-sided dice representing the ones and tens digits, respectively. Consult the d66 table.
+
+#### Chaos Table
+
+|    | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|--|
+| 10 | *Consumed by flames of chaos!* d10 Fire Damage to all in Blast area centered on you. | *Polymorph!* A random creature turns into a toad. Lasts until the toad is kissed. |   |   |   |   |
+| 20 |   |   |   |   |   |   |
+| 30 |   |   |   |   |   |   |
+| 40 |   |   |   |   |   |   |
+| 50 |   |   |   |   |   |   |
+| 60 |   |   |   |   |   |   |
+
 ### Grave Goods
 Match your highest [Ability Score](#ability-score) against your [Hit Protection](#character-creation) to find your starting equipment from the grave.
 
-**Starting Equipment Table**
+**Mementos Table**
 
 | AS   | 1 HP             | 2 HP       | 3 HP       | 4 HP      | 5 HP       | 6 HP          |
 |------|------------------|------------|------------|-----------|------------|---------------|
-| 2--8 | [Servant of Chaos](#servant-of-chaos) | Pyromancer | Tinkerer   | Cannoneer | Duelist    | Ardent Knight |
-| 9    | Witch            | Alchemist  | Surgeon    | Musketeer | Aristocrat | Mercenary     |
-| 10   | Heretic          | Astronomer | Blacksmith | Archer    | Acrobat    | Foot Soldier  |
-| 11   | Fanatic          | Magician   | Librarian  | Trapper   | Robber     | Town Guard    |
-| 12   | Ascetic Monk     | Wanderer   | Peasant    | Hermit    | Thief      | Deprived      |
+| 2--8 | [Servant of Chaos](#servant-of-chaos) | [Pyromancer](#pyromancer) | [Tinkerer](#tinkerer)   | [Cannoneer](#cannoneer) | [Duelist](#duelist)    | [Ardent Knight](#ardent-knight) |
+| 9    | [Witch](#witch)            | [Alchemist](#alchemist)  | [Surgeon](#surgeon)    | [Musketeer](#musketeer) | [Aristocrat](#aristocrat) | [Mercenary](#mercenary)     |
+| 10   | [Heretic](#heretic)          | [Astronomer](#astronomer) | [Blacksmith](#blacksmith) | [Archer](#archer)    | [Acrobat](#acrobat)    | [Foot Soldier](#foot-soldier)  |
+| 11   | [Fanatic](#fanatic)          | [Sorcerer](#sorcerer)   | [Librarian](#librarian)  | [Trapper](#trapper)   | [Bandit](#bandit)     | [Town Guard](#town-guard)    |
+| 12   | [Ascetic Monk](#ascetic-monk)     | [Wanderer](#wanderer)   | [Peasant](#peasant)    | [Hermit](#hermit)    | [Thief](#thief)      | [Deprived](#deprived)      |
 
 #### Servant of Chaos
-*A forgotten servant of a nameless god.*
+*A long forgotten servant of a nameless god.*
 
-Grimoire of Chaos, Ritual Dagger of Lifesteal
+[Grimoire of Chaos](#grimoires), Ritual Dagger ([Hand Weapon](#arms)), Tattered Black Robes.
 
 #### Pyromancer
