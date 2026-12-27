@@ -22,7 +22,7 @@ The modifier (mod) is the amount a score differs from 10.
 6. Write your epitaph (name and grave inscription).
 
 ## Equipment
-Notation: + DEX means to add the [score's modifier](#modifier).
+*Notation: + DEX means to add the [score's modifier](#modifier).*
 
 ### Arms
 - **Unarmed Attack**: d4 Damage.
@@ -51,7 +51,9 @@ Notation: + DEX means to add the [score's modifier](#modifier).
 - **Antitoxin**: Neutralises most toxins.
 
 ### Grimoires
-- **Chaos:** *The book is bound in patchwork flesh. An eye peers out from the cover, blinking and watching--its color always changing.* Reading from this book causes an unpredictable effect. Roll two six-sided dice representing the ones and tens digits, respectively. Consult the d66 table.
+*Ancient tomes of magic not meant for the eyes of man.*
+
+- **Chaos:** *The book is bound in patchwork flesh. An eye peers out from the cover, blinking and watching--its color always changing.* Reading from this book causes an unpredictable effect. Roll two six-sided dice representing the ones and tens digits, respectively. Consult the d66 chaos table.
 
 #### Chaos Table
 
@@ -64,6 +66,10 @@ Notation: + DEX means to add the [score's modifier](#modifier).
 | 50 |   |   |   |   |   |   |
 | 60 |   |   |   |   |   |   |
 
+### Relics
+*Accursed artifacts lost to time. Beware, for power always comes at a great sacrifice.*
+
+
 ### Grave Goods
 Match your highest [Ability Score](#ability-score) against your [Hit Protection](#character-creation) to find your starting equipment from the grave.
 
@@ -73,7 +79,7 @@ Match your highest [Ability Score](#ability-score) against your [Hit Protection]
 |------|------------------|------------|------------|-----------|------------|---------------|
 | 2--8 | [Servant of Chaos](#servant-of-chaos) | [Pyromancer](#pyromancer) | [Tinkerer](#tinkerer)   | [Cannoneer](#cannoneer) | [Duelist](#duelist)    | [Ardent Knight](#ardent-knight) |
 | 9    | [Witch](#witch)            | [Alchemist](#alchemist)  | [Surgeon](#surgeon)    | [Musketeer](#musketeer) | [Aristocrat](#aristocrat) | [Mercenary](#mercenary)     |
-| 10   | [Heretic](#heretic)          | [Astronomer](#astronomer) | [Blacksmith](#blacksmith) | [Archer](#archer)    | [Acrobat](#acrobat)    | [Foot Soldier](#foot-soldier)  |
+| 10   | [Heretic](#heretic)          | [Astrologer](#Astrologer) | [Blacksmith](#blacksmith) | [Archer](#archer)    | [Acrobat](#acrobat)    | [Foot Soldier](#foot-soldier)  |
 | 11   | [Fanatic](#fanatic)          | [Sorcerer](#sorcerer)   | [Librarian](#librarian)  | [Trapper](#trapper)   | [Bandit](#bandit)     | [Town Guard](#town-guard)    |
 | 12   | [Ascetic Monk](#ascetic-monk)     | [Wanderer](#wanderer)   | [Peasant](#peasant)    | [Hermit](#hermit)    | [Thief](#thief)      | [Deprived](#deprived)      |
 
@@ -83,3 +89,58 @@ Match your highest [Ability Score](#ability-score) against your [Hit Protection]
 [Grimoire of Chaos](#grimoires), Ritual Dagger ([Hand Weapon](#arms)), Tattered Black Robes.
 
 #### Pyromancer
+[Ember of the First Flame](#relics), Hand Axe ([Hand Weapon](#arms)), Flamekeeper's Vestments (Fire Resist 1).
+
+#### Tinkerer
+
+#### Cannoneer
+
+#### Duelist
+
+#### Ardent Knight
+
+#### Witch
+
+#### Alchemist
+
+#### Surgeon
+
+#### Musketeer
+
+#### Aristocrat
+
+#### Mercenary
+
+#### Heretic
+
+#### Astrologer
+
+#### Blacksmith
+
+#### Archer
+
+#### Acrobat
+
+#### Foot Soldier
+
+#### Fanatic
+
+#### Sorcerer
+
+#### Librarian
+
+#### Trapper
+
+#### Bandit
+
+#### Town Guard
+
+#### Ascetic Monk
+
+#### Wanderer
+
+#### Peasant
+
+#### Hermit
+
+#### Thief
