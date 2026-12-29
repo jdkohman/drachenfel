@@ -148,6 +148,16 @@ th:first-child, td:first-child {
   white-space: normal;
 }
 
+#alchemical-secrets-table + table th:not(:first-child) {
+  text-align: left;
+}
+
+#alchemical-secrets-table + table :is(td, th):nth-child(n + 3) {
+  min-width: 20rem;
+  max-width: 20rem;
+  white-space: normal;
+}
+
 @media (prefers-color-scheme: dark) {
   body {
     background: #181818;
